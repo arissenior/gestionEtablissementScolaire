@@ -1,0 +1,25 @@
+school_management/
+├── app/
+│   ├── controllers/
+│   ├── models/
+│   ├── views/
+│   ├── core/
+│   ├── middleware/
+│   └── api/
+├── public/
+│   ├── assets/
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── img/
+│   ├── index.php
+│   └── api.php
+├── config/
+├── migrations/
+├── tests/
+│   ├── unit/
+│   └── integration/
+├── backups/
+├── cache/
+├── logs/
+├── scripts/
+└── vendor/
